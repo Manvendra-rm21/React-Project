@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+#crd::-webkit-scrollbar{
+    display: none;
+}
